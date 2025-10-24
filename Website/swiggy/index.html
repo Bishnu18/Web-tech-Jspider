@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+             margin: 0px;
+            padding: 0px;
+            font-family: sans-serif;
+        }
+        .container{
+            background-color: #fc8019;
+        }
+        /* Navbar container */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff; /* keep white background */
+  font-family: Arial, sans-serif;
+}
+
+/* Logo */
+.logo img {
+  height: 40px;
+}
+
+/* Nav links container */
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* All links */
+nav ul li a {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #fc8019; /* swiggy orange */
+}
+
+/* Get the App button style */
+nav ul li:nth-child(3) a {
+  border: 1px solid #000;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+nav ul li:nth-child(3) a:hover {
+  background-color: #f2f2f2;
+}
+
+/* Sign in button */
+nav ul li:last-child a {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+nav ul li:last-child a:hover {
+  background-color: #333;
+}
+
+        .hero {
+  background: #fc8019;  /* Swiggy orange */
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+.hero h1 {
+  color: #fff;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.3;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  font-family: Arial, sans-serif;
+}
+.search-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.search-boxes input {
+  padding: 15px 20px;
+  border-radius: 30px;
+  border: none;
+  width: 280px;
+  font-size: 14px;
+  outline: none;
+}
+.services {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  padding: 20px 0;
+  
+}
+/* .services .card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px; 
+  flex: 1;
+  display: flex;
+  text-align: center;
+} */
+.services img {
+  max-width: 300px;
+  margin-bottom: 300px;
+}
+.container2 {
+  padding: 40px 20px;
+  background: #fff;
+}
+
+.container2 h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Slider with scroll */
+.slider {
+  overflow-x: auto;       /* horizontal scroll */
+  white-space: nowrap;    /* prevent wrapping */
+  scrollbar-width: none;  /* hide scrollbar (Firefox) */
+}
+
+.slider::-webkit-scrollbar {
+  display: none;          /* hide scrollbar (Chrome, Edge, Safari) */
+}
+
+/* Each row */
+.row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Each slide */
+.slide {
+  width: 120px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.slide img:hover {
+  transform: scale(1.1);
+}
+
+.slide p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+        <nav>
+    <div class="logo">
+  <img src="https://media-assets.swiggy.com/portal/testing/seo-home/Group.svg" alt="Swiggy Logo">
+</div>
+    <ul type="none">
+      <li><a href="#">Swiggy Corporate</a></li>
+      <li><a href="#">Partner with us</a></li>
+      <li><a href="#">Get the App</a></li>
+      <li><a href="#">Sign in</a></li>
+    </ul>
+  </nav>
+    </header>
+    <section class="hero">
+  <h1>Order food & groceries. Discover best restaurants. Swiggy it!</h1>
+  <div class="search-boxes">
+    <input type="text" placeholder="Enter your delivery location">
+    <input type="text" placeholder="Search for restaurant, item or more">
+  </div>
+</section>
+<section class="services">
+  <div class="card">
+    <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/23/ec86a309-9b06-48e2-9adc-35753f06bc0a_Food3BU.png" alt="Food Delivery" />
+    
+  </div>
+  <div class="card">
+    <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/23/b6d9b7ab-91c7-4f72-9bf2-fcd4ceec3537_DO3BU.png" alt="Instamart" />
+    
+  </div>
+  <div class="card">
+    <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/23/b6d9b7ab-91c7-4f72-9bf2-fcd4ceec3537_DO3BU.png" alt="Dineout" />
+    
+  </div>
+</section>
+    </div>
+    <div class="container2">
+  <h2>Order our best food options</h2>
+
+  <!-- Slider wrapper -->
+  <div class="slider">
+    <!-- Row 1 -->
+    <div class="row">
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Biryani"><p>Biryani</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Pizza"><p>Pizza</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Shawarma"><p>Shawarma</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Chinese"><p>Chinese</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Burger"><p>Burger</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Cake"><p>Cake</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="North Indian"><p>North Indian</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="South Indian"><p>South Indian</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Dosa"><p>Dosa</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Biryani.png" alt="Rolls"><p>Rolls</p></div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row">
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Pav Bhaji"><p>Pav Bhaji</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Kebab"><p>Kebab</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Noodles"><p>Noodles</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Ice Cream"><p>Ice Cream</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Juice"><p>Juice</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Samosa"><p>Samosa</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Salad"><p>Salad</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Pasta"><p>Pasta</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Soup"><p>Soup</p></div>
+      <div class="slide"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chinese.png" alt="Fries"><p>Fries</p></div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

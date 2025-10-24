@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table>thead>tr>th{
+            background-color: blueviolet;
+        }
+        table>thead>tr>td+td{
+            background-color: darkblue;
+        }
+        table>tbody>tr>td{
+            background-color: black;
+        }
+        table>tbody>tr>td+td+td{
+            background-color: aquamarine;
+        }
+        table>tbody>tr+tr>td{
+            background-color: brown;
+        }
+        table>tbody>tr+tr>td+td{
+            background-color: fuchsia;
+        }
+        table>tbody>tr+tr>td+td+td{
+            background-color: lightblue;
+        }
+        table>tbody>tr+tr+tr>td{
+            background-color: darkgoldenrod;
+        }
+        table>tbody>tr+tr+tr>td+td{
+            background-color: darkgreen;
+        }
+        table>tbody>tr+tr+tr>td+td+td{
+            background-color: lightblue;
+        }
+        ol>li+li+li+li+li{
+            background-color: red;
+        }
+        ol>li+li+li+li{
+            background-color: blue;
+        }
+        ol>li+li+li{
+            background-color: blueviolet;
+        }
+        ol>li+li{
+            background-color: black;
+        }
+        ol>li{
+            background-color: darkorange;
+        }
+        ul>li+li+li+li+li{
+            background-color: darkblue;
+        }
+        ul>li+li+li+li{
+            background-color: darkcyan;
+        }
+        ul>li+li+li{
+            background-color: darkkhaki;
+        }
+        ul>li+li{
+            background-color: darkorchid;
+        }
+        ul>li{
+            background-color: darkslateblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Table</h1>
+    <table border="5" cellpadding="10">
+        <tbody>
+            <thead>
+                <tr>
+                    <th>head</th>
+                    <th>head</th>
+                    <th>head</th>
+                    <th>head</th>
+                </tr>
+                <tr>
+                    <td>data</td>
+                    <td>data</td>
+                    <td>data</td>
+                    <td>data</td>
+                </tr>
+                <tr>
+                    <td>data</td>
+                    <td>data</td>
+                    <td>data</td>
+                    <td>data</td>
+                </tr>
+                <tr>
+                    <td>data</td>
+                    <td>data</td>
+                    <td>data</td>
+                    <td>data</td>
+                </tr>
+            </thead>
+        </tbody>
+    </table>
+    <ol>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item</li>
+    </ol>
+    <br><br><br><br><br><br><br><br>
+    <ul>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item</li>
+    </ul><br><br><br><br><br><br><br><br>
+    <ol>
+        <li>list item</li>
+        <li>list item</li>
+        <li>list item
+            <ul>
+                <li>item list</li>
+                <li>item list</li>
+                <li>item list</li>
+                <li>item list</li>
+            </ul>
+        </li>
+        <li>list item</li>
+        <li>list item</li>
+    </ol>
+</body>
+</html>

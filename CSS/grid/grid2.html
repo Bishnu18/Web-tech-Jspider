@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul>li{border: 2px solid red;}
+        ul{
+             display: grid;
+            grid-template-rows:repeat(3,1fr);
+            grid-template-columns: repeat(3,1fr);
+            gap: 10px;
+        }
+        #child1{
+            grid-row: 1/2;
+        }
+        #child2{
+            grid-column: 2/3;
+        }
+        #child3{
+            grid-row: 3/4;
+        }
+        #child3{
+            grid-row: 2/3;
+        }
+#child4{
+            grid-row: 2/3;
+        }
+#child5{
+            grid-row: 3/4;
+        }
+#child6{
+            grid-row: 1/2;
+        }
+        #child7{
+            grid-row: 3/4;
+        }
+        #child8{
+            grid-row: 3/4;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <ul type="none">
+        <li id="child1">1</li>
+        <li id="child2">2</li>
+        <li id="child3">3</li>
+        <li id="child4">4</li>
+        <li id="child5">5</li>
+        <li id="child6">6</li>
+        <li id="child7">7</li>
+        <li id="child8">8</li>
+    </ul>
+</body>
+</html>

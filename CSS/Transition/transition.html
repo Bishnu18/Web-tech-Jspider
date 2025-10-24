@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #div1{
+            height: 100px;
+            width: 100px;
+            background-color: blueviolet;
+            /**/
+            transition: all 5s;
+        }
+        #div1:hover{
+            height: 200px;
+            width: 200px;
+            background-color: brown;
+            border-radius: 50%;
+        }
+        button{
+            border: none;
+            padding: 10px;
+            transition: all 1s;
+        }
+        button:hover{
+            background-color: cadetblue;
+        }
+        #div2{
+            height: 200px;
+            width: 200px;
+            border: 2px solid red;
+            background-image: url(../image/attack.jpg);
+            background-size: 200px 200px;
+            background-repeat: no-repeat;
+            transition: all 2s;
+        }
+        #div2:hover{
+            background-image: url(../image/Death_Note.jpg);
+        }
+    </style>
+</head>
+<body>
+    <h1>Transition property</h1>
+    <p>it is used to change the value smoothly</p>
+    <p>in this prperties we have to specify 2 things
+        1. prperty name
+        2.duration(in sec)
+    </p>
+    <div id="div1"></div><br>
+    <button>click here</button><br>
+    <div id="div2"></div>
+    <br><br><br><br><br><br><br><br><br>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12 Column Grid</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr); /* 12 equal columns */
+      gap: 10px;
+      padding: 20px;
+    }
+
+    .box {
+      background: #4f7cff;
+      color: white;
+      text-align: center;
+      font-size: 20px;
+      padding: 20px 0;
+      border-radius: 5px;
+    }
+
+    /* Grid spanning like in image */
+    .col-12 { grid-column: span 12; }
+    .col-6  { grid-column: span 6; }
+    .col-4  { grid-column: span 4; }
+    .col-3  { grid-column: span 3; }
+    .col-2  { grid-column: span 2; }
+    .col-1  { grid-column: span 1; }
+
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <div class="box col-12">12</div>
+    <div class="box col-6">6</div>
+    <div class="box col-6">6</div>
+    <div class="box col-4">4</div>
+    <div class="box col-4">4</div>
+    <div class="box col-4">4</div>
+    <div class="box col-3">3</div>
+    <div class="box col-3">3</div>
+    <div class="box col-3">3</div>
+    <div class="box col-3">3</div>
+    <div class="box col-2">2</div>
+    <div class="box col-2">2</div>
+    <div class="box col-2">2</div>
+    <div class="box col-2">2</div>
+    <div class="box col-2">2</div>
+    <div class="box col-2">2</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+    <div class="box col-1">1</div>
+  </div>
+</body>
+</html>

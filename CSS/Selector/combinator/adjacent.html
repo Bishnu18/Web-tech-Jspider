@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div+h1{
+            color: red;
+        }
+        span+p{
+            color: blue;
+        }
+        div+p{
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>adjacent Combinator selector</h1>
+    <p>It is used to target the element witch is present immediatly after the closing tag of the specified element</p>
+    <p>It is represent with +</p>
+    <div>
+        <h1>dirct member of div</h1>
+        <p>direct member of div</p>
+        <span>
+            <h1>indirect member of div, direct member of span</h1>
+            <h1>indirect member of div, direct member of span</h1>
+        </span>
+        <p>adjacent sibling of spantag, direct member of div</p>
+    </div>
+
+</body>
+</html>

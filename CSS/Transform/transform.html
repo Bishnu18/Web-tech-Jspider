@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transform property</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 30px;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background: violet;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.6s ease;
+    }
+
+    /* Different hover transforms */
+    .rotate45:hover {
+      transform: rotate(45deg);
+    }
+
+    .rotateNeg45:hover {
+      transform: rotate(-45deg);
+    }
+
+    .rotateX:hover {
+      transform: rotateX(360deg);
+    }
+
+    .rotateY:hover {
+      transform: rotateY(360deg);
+    }
+
+    .rotateZ:hover {
+      transform: rotateZ(360deg);
+    }
+    /*different hover transform*/
+     .scale0:hover {
+      transform: scale(0.5);
+    }
+
+    .scale1:hover {
+      transform: scale(2,3);
+    }
+
+    .scaleX2:hover {
+      transform: scaleX(1.5);
+    }
+
+    .scaleY3:hover {
+      transform: scaleY(1.5);
+    }
+    /*different hover transformer*/
+    .skew0:hover {
+      transform: skew(360deg);
+    }
+
+    .skew1:hover {
+      transform: skew(-360deg);
+    }
+
+    .skew2:hover {
+      transform: skewX(45deg);
+    }
+
+    .skew3:hover {
+      transform: skewY(45deg);
+    }
+    /*different transformer*/
+     .translate0:hover {
+      transform: translate(100px,100px);
+    }
+
+    .translate1:hover {
+      transform: translate(100px);
+    }
+
+    .translate2:hover {
+      transform: translateX(100px);
+    }
+
+    .translate3:hover {
+      transform: translateY(100px);
+    }
+
+    
+  </style>
+</head>
+<body>
+  <h1>Transform property</h1>
+  <div class="container">
+    <p><b>rotate():-</b></p><br>
+    <div class="box rotate45">Hover on me</div>
+    <div class="box rotateNeg45">Hover on me</div>
+    <div class="box rotateX">Hover on me</div>
+    <div class="box rotateY">Hover on me</div>
+    <div class="box rotateZ">Hover on me</div>
+  </div><br><br><br><br><br><br>
+  <hr>
+  <div class="container">
+    <p><b>scale():-</b></p><br>
+    <div class="box scale0">Hover on me</div>
+    <div class="box scale1">Hover on me</div>
+    <div class="box scaleX2">Hover on me</div>
+    <div class="box scaleY3">Hover on me</div>
+    
+  </div><br><br><br><br><br><br>
+  <hr>
+  <div class="container">
+    <p><b>skew():-</b></p><br>
+    <div class="box skew0">Hover on me</div>
+    <div class="box skew1">Hover on me</div>
+    <div class="box skew2">Hover on me</div>
+    <div class="box skew3">Hover on me</div>
+    
+  </div><br><br><br><br><br><br>
+  <hr>
+  <div class="container">
+    <p><b>translate():-</b></p><br>
+    <div class="box translate0">Hover on me</div>
+    <div class="box translate1">Hover on me</div>
+    <div class="box translate2">Hover on me</div>
+    <div class="box translate3">Hover on me</div>
+    
+  </div>
+
+</body>
+</html>

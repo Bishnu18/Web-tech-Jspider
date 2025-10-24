@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       div{ width: 100px;
+        height: 100px;
+            background-color: blueviolet;
+            animation-name: movingele;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+       }
+       @keyframes movingele {
+        0%{
+            margin-left: 0px;
+            margin-top: 0px;
+        }
+        25%{
+            margin-left: 400px;
+            margin-top: 0px;
+        }
+        50%{
+            margin-left: 400px;
+            margin-top: 200px;
+        }
+        75%{
+            margin-left: 0px;
+            margin-top: 200px;
+        }
+        100%{
+            margin-left: 0px;
+            margin-top: 0px;
+        }
+        
+       }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

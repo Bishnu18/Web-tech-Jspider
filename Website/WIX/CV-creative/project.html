@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #f5f5f5;
+    }
+    header .logo {
+      font-weight: bold;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+    }
+    header .logo span {
+      margin-left: 10px;
+      font-weight: normal;
+      font-size: 14px;
+      background-color: orange;
+      color: #666;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 16px;
+      color: #000;
+    }
+    nav a:hover {
+      color: goldenrod;
+    }
+    nav a.active {
+      color: goldenrod;
+    }
+
+    
+    .projects {
+      padding: 60px;
+    }
+    .projects h1 {
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+    .project {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+    .project:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+    .project-text {
+      width: 50%;
+    }
+    .project-text h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+    .project-text p {
+      line-height: 1.6;
+      color: #444;
+    }
+    .project-img {
+      width: 40%;
+    }
+    .project-img img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    
+    footer {
+      border-top: 1px solid #ddd;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      background: #f5f5f5;
+    }
+    footer div {
+      width: 30%;
+    }
+    footer h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    footer p, footer a {
+      font-size: 14px;
+      color: #333;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="logo">
+      <a href="./index.html" style="text-decoration:none; color:black;">Bishnu Basudev Patra</a>
+      <span>Softere Devloper</span>
+    </div>
+    <nav>
+      <a href="./resume.html">Resume</a>
+      <a href="./project.html" class="active">Projects</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </header>
+
+  
+  <section class="projects">
+    <h1>Projects</h1>
+
+    <div class="project">
+      <div class="project-text">
+        <h2>E-Commerce Website</h2>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It’s easy. 
+          Just click “Edit Text” or double click me to add your own content and 
+          make changes to the font. I’m a great place for you to tell a story and 
+          let your users know a little more about you.
+        </p>
+      </div>
+      <div class="project-img">
+        <img src="image/project1.png" alt="Project 01 Image">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-text">
+        <h2>Crypto-trading App</h2>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It’s easy. 
+          Just click “Edit Text” or double click me to add your own content and 
+          make changes to the font. I’m a great place for you to tell a story and 
+          let your users know a little more about you.
+        </p>
+      </div>
+      <div class="project-img">
+        <img src="image/project2.png" alt="Project 03 Image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <h3>Phone</h3>
+      <p>9078459222</p>
+    </div>
+    <div>
+      <h3>Email</h3>
+      <p>bishnubasudevpatra@gmail.com</p>
+    </div>
+    <div>
+      <h3>Follow Me</h3>
+      <p>
+        <a href="#">LinkedIn</a> | <a href="#">Twitter</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

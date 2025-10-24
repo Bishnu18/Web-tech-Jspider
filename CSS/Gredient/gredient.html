@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .children{
+            height: 200px;
+            width: 200px;
+            transition: all 1s;
+            border-radius: 10px;
+            box-shadow: 10px  0px 10px red;
+        }
+        #linear{
+            height: 200px;
+            width: 200px;
+            background-image: linear-gradient(red, blue, aqua, black, white, yellow, orange );
+        }
+        #radial{
+               height: 200px;
+            width: 200px;
+            background-image: radial-gradient(red, blue, aqua, black, white, yellow, orange );
+
+        }
+        #conic{
+               height: 200px;
+            width: 200px;
+            background-image: conic-gradient(red, blue, aqua, black, white, yellow, orange );
+
+        }
+        #linear:hover,#radial:hover,#conic:hover{
+            transform: scale(1.2);
+        }
+        .parent{
+            display: flex;
+            justify-content: space-around;
+        }
+        p{font-size: 25px;}
+        h1{
+            text-align: center;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            background-image: linear-gradient(90deg,#c77BF4 0%, #FF5672 100%);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>gradient</h1>
+    <div class="parent">
+        <div class="children" id="linear"></div>
+        <div class="children" id="radial"></div>
+        <div class="children" id="conic"></div>
+    </div>
+    <div class="parent">
+        <p>linear</p>
+        <p>radial</p>
+        <p>conic</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV-Creative</title>
+  <link rel="icon" href="./image/image.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8 fixed; 
+    }
+
+    
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: white;
+      position: sticky;
+      top: 0;
+    }
+
+    nav .logo {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    nav .logo span {
+      height: 15px;
+      width: 15px;
+      background: orange;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: black;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    nav ul li {
+      border-left: 1px solid #000;
+      padding-left: 15px;
+    }
+
+    nav ul li:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    
+    .main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px;
+    }
+
+    .main img {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 50px;
+    }
+
+    .main-text {
+      max-width: 500px;
+    }
+
+    .main-text h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+
+    .main-text h2 {
+      margin-top: 20px;
+      font-size: 22px;
+    }
+
+    .main-text p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    
+    .buttons {
+      display: flex;
+      gap: 20px;
+      
+    }
+    .resume:hover{color: orangered;}
+    .projects:hover{color: orangered;}
+    .contact:hover{color: orangered;}
+    .buttons a {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      text-decoration: none;
+      color: black;
+      border: 2px solid black;
+      transition: 0.3s ease;
+    }
+
+    
+    .resume { background: orange; }
+    .projects { background: white; }
+    .contact { background: aqua; }
+
+   
+    .resume:hover { background: aqua; }
+    .projects:hover { background: aqua; }
+    .contact:hover { background: white; }
+
+    
+    footer {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px 20px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+    }
+
+    footer div {
+      text-align: center;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: black;
+      margin: 0 5px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <nav>
+    <div class="logo"><span></span> Bishnu Basudev Patra </div>
+    <ul>
+      <li><a href="./resume.html">Resume</a></li>
+      <li><a href="./project.html">Projects</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <section class="main">
+    <img src="image/profile.jpg" alt="Profile Picture">
+    <div class="main-text">
+      <h1>Hello</h1>
+      <h2>A Bit About Me</h2>
+      <p>
+        You are Bishnu Basudev Patra, a dedicated and curious learner from Baripada, currently pursuing your B.Tech in Computer Science at Centurion University, Bhubaneswar. You completed your schooling at Stewart School, Bhubaneswar, where you built a strong academic foundation. Alongside your studies, you are actively exploring different areas of computer science, including React.js, data structures, MySQL, data warehousing, information security, and database administration.
+      </p>
+      <div class="buttons">
+        <a href="./resume.html" class="resume">Resume</a>
+        <a href="./project.html" class="projects">Projects</a>
+        <a href="./contact.html" class="contact">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer>
+    <div>
+      <strong>Phone</strong><br>
+      9078459222
+    </div>
+    <div>
+      <strong>Email</strong><br>
+      bishnubasudevpatra@gmail.com
+    </div>
+    <div>
+      <strong>Follow Me</strong><br>
+      <a href="#">in</a>
+      <a href="#">&nacute;</a>
+    </div>
+    <div>
+       2025 By Bishnu.<br>
+      Powered and secured by <a href="#">JSpider</a>
+    </div>
+  </footer>
+
+</body>
+</html>
